@@ -19,7 +19,7 @@
   <a href="#联系作者">联系作者</a>
 </p>
 
-TokiQuantLab EA 把 TradingView 风格的指标、绘图和图层菜单带到 MT5 的 K 线图上。你可以直接框出计划交易的价格区间，预览整批挂单和预计亏损，再决定是否提交。成交之后，也能在同一张图上追踪批次、调整保护、分批兑现利润，或在回踩时临时对冲净仓。
+TokiQuantLab EA 是 TokiQuantLab 开发的 **MetaTrader 5（MT5）交易助手**。它把 TradingView 风格的图表工具、批量限价单和仓位风控放到同一张 K 线图上。可以画出价格区间，预览整批挂单和预计亏损再提交。成交后，可以追踪批次、调整止损、分批止盈或在回踩时临时对冲净仓。下载版适用于 MT5 对冲模式模拟账户。
 
 <p align="center">
   <a href="./assets/guide/01-gold-chart-overview.png"><img src="./assets/guide/01-gold-chart-overview.png" alt="黄金模拟账户实拍，展示黄金时段、交易面板、区域吸筹矩形、持仓与挂单价格线" width="100%"></a>
