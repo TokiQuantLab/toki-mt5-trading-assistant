@@ -19,7 +19,7 @@
   <a href="#contact">Contact</a>
 </p>
 
-TokiQuantLab EA brings TradingView-style chart tools and a customizable trading panel to MetaTrader 5. Draw a price zone on the chart to preview an entire batch of pending orders and its estimated loss before submitting. Once orders fill, use the same workspace to track batches, adjust stops, take partial profits, or hedge net exposure during a pullback.
+TokiQuantLab EA is a **MetaTrader 5 (MT5) trading assistant and Expert Advisor** by TokiQuantLab. It adds TradingView-style charts, batch limit orders, and position risk controls to the MT5 chart. Draw a price zone to preview pending orders and their estimated loss before you submit. After orders fill, track batches, adjust stops, take partial profits, or hedge net exposure. The downloadable demo runs on MT5 hedging-mode demo accounts.
 
 <p align="center">
   <a href="./assets/guide/01-gold-chart-overview.png"><img src="./assets/guide/01-gold-chart-overview.png" alt="Gold demo-account chart showing session shading, the trading panel, an order-entry zone, and position and order levels" width="100%"></a>
