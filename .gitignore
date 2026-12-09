@@ -1,0 +1,16 @@
+AGENTS.md
+DEVELOPMENT.md
+DESIGN.md
+config/brand-theme.json
+# MT5 source, builds and terminal data
+*.mq5
+*.mqh
+*.ex5
+*.ex4
+*.mq4
+*.set
+*.chr
+*.log
+*.dat
+*.ini
+.DS_Store
