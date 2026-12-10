@@ -181,13 +181,13 @@ A checkmark means a feature is currently enabled. Refer to your own panel for ac
 
 ## Contact
 
-I'm **Toki**, the creator of TokiQuantLab. Scan the WeChat QR code to share feedback on the EA or discuss product, brand, or content collaborations.
+If you’re interested in this project, consider giving it a star. Your support encourages me to keep improving it.
+
+Scan the WeChat QR code below if you’d like to learn more, share feedback, or discuss a collaboration.
 
 **Email** · [toki.lai@outlook.com](mailto:toki.lai@outlook.com)
 
 <p><a href="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/wechat-qr.png"><img src="https://raw.githubusercontent.com/TokiQuantLab/TokiQuantLab/main/assets/wechat-qr.png" alt="TokiQuantLab WeChat contact QR code, select to view full size" width="220"></a></p>
-
-Find more ways to get in touch on the [TokiQuantLab GitHub profile](https://github.com/TokiQuantLab).
 
 ## Related Projects
 
